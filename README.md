@@ -8,7 +8,7 @@
 
 <br><br>
 
-[straw](https://docka.straw.page) 𓏵 [twt](https://x.com/pillmaiden)
+[straw](https://stainedbedcovers.straw.page) 𓏵 [ata](https://stainedbedcovers.atabook.org)
 
 <br><br>
 
