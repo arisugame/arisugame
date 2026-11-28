@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=arisugame&label=%E1%A8%B3%EA%92%B0%D8%9F%D9%82%EF%B9%8F%EF%B8%8Fo%CC%B4%CC%B6%CC%B7%CC%B8%CC%B7%CC%B7%CC%B8%CC%B7%20%EA%92%B1%EA%92%B6%CC%AF%EA%AD%B7&color=a96753&style=flat">
+<img src="https://komarev.com/ghpvc/?username=arisugame&label=%E1%A8%B3%EA%92%B0%D8%9F%D9%82%EF%B9%8F%EF%B8%8Fo%CC%B4%CC%B6%CC%B7%CC%B8%CC%B7%CC%B7%CC%B8%CC%B7%20%EA%92%B1%EA%92%B6%CC%AF%EA%AD%B7&color=000000&style=flat">
 
 <br><br>
 
-<img src="https://files.catbox.moe/5fkiq6.png" width="420">
+<img src="https://cdn.donmai.us/original/bb/8c/__kaenbyou_rin_reiuji_utsuho_and_esidisi_touhou_and_1_more_drawn_by_rioshi__bb8ca231dfce90199a28951a5d636d66.jpg" width="420">
 
 <br><br>
 
